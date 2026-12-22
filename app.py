@@ -6,16 +6,27 @@ from flask import Flask
 
 # --- AYARLARINIZI BURAYA YAZIN ---
 BOT_TOKEN = "8844705084:AAHP9PoZggTDAMC3T4CzS-0grguYdvMVbP0"
-CHAT_ID = "-1003802216590"
-SANIYE = 10  # Kaç saniyede bir mesaj atılsın?
+CHAT_ID = "-1004477371738"
+SANIYE = 3  # Kaç saniyede bir mesaj atılsın?
 
 # Alt alta yazdığınız her satır sırayla ayrı mesaj olarak gider
 MESAJLAR = """
-selam
-ben
-xd
-o
-xd
+anana atlı süvari 
+kılıcıyla dalarım xd
+anan1n am1na xd
+zebel mührü basar1m xd
+anan1n gözlerine xd
+kaynar sular dökeceğim
+anan1n çenesine xd
+hook 4tay1m xd
+anan1n gözünü ç1kar1r1m 
+anan1n am1na xd
+s1on gibi bodozlama g1rey1m xd
+anan1n burun deliklerine xd
+akıtırım xd
+ananın gözüne 
+kum 4tay1m xd
+
 """
 # ---------------------------------
 
