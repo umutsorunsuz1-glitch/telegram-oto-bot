@@ -12,10 +12,7 @@ SANIYE = 10  # Kaç saniyede bir mesaj atılsın?
 # Alt alta yazdığınız her satır sırayla ayrı mesaj olarak gider
 MESAJLAR = """
 selam
-ben
-xd
-o
-xd
+xdxdd
 """
 # ---------------------------------
 
